@@ -165,5 +165,3 @@ outputs/
   predictions.json                     sorties image par image
 tests/
 ```
-#   S m a r t D o c - I n g 0 2  
- 
