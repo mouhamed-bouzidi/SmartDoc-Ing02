@@ -1,0 +1,34 @@
+{
+  "base": {
+    "global": {
+      "n": 42,
+      "exact_strict": 0.4523809523809524,
+      "exact_tolerant": 0.5,
+      "cer": 0.23950456509021092
+    }
+  },
+  "norm": {
+    "global": {
+      "n": 42,
+      "exact_strict": 0.42857142857142855,
+      "exact_tolerant": 0.47619047619047616,
+      "cer": 0.20318811223412392
+    }
+  },
+  "robust": {
+    "global": {
+      "n": 42,
+      "exact_strict": 0.5,
+      "exact_tolerant": 0.5476190476190477,
+      "cer": 0.13883582119100413
+    }
+  },
+  "adaptatif": {
+    "global": {
+      "n": 42,
+      "exact_strict": 0.4523809523809524,
+      "exact_tolerant": 0.5,
+      "cer": 0.1826360651957964
+    }
+  }
+}

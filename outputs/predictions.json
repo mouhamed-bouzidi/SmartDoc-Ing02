@@ -1,0 +1,290 @@
+{
+  "base": {
+    "document-ar.png": {
+      "nom_entreprise": "الشركة التونسية للصناعات والرزبوت",
+      "matricule_fiscal": "1629485A",
+      "adresse": "المنتطقة الصناعية طريق قابس كلم 4. 3052 صقاقس"
+    },
+    "document-fr.png": {
+      "nom_entreprise": "SOCIÉTÉ MÉDITERRANÉENNE DE LOGISTIQUE ET SERVICES",
+      "matricule_fiscal": "1584392M",
+      "adresse": "18, rue des Oliviers, Zone Industrielle Charguia II, 2035 Ariana"
+    },
+    "document-ar_light_00.jpg": {
+      "nom_entreprise": "الشركة التونسية للصناعات الغذائية والزبوت",
+      "matricule_fiscal": "1629485A",
+      "adresse": null
+    },
+    "document-ar_light_01.jpg": {
+      "nom_entreprise": "الشركة التونسية للصناعات الغذائية والزبوت",
+      "matricule_fiscal": "1629485A",
+      "adresse": "المنطقة الصناعية طريق قابس كلم 4. 3052 صفاقكس"
+    },
+    "document-ar_light_02.jpg": {
+      "nom_entreprise": "الشركة التوتسية للصناعات الغذالية والزبوت",
+      "matricule_fiscal": "1629485A",
+      "adresse": "المنتطقة الصناعية طريق قابس كلم 4, 3052 صفاقفكس"
+    },
+    "document-ar_light_03.jpg": {
+      "nom_entreprise": null,
+      "matricule_fiscal": "5922019A",
+      "adresse": null
+    },
+    "document-ar_light_04.jpg": {
+      "nom_entreprise": null,
+      "matricule_fiscal": "1629485A",
+      "adresse": null
+    },
+    "document-ar_light_05.jpg": {
+      "nom_entreprise": "الشركة التونسية لتصناعات والزبوت",
+      "matricule_fiscal": "1629485A",
+      "adresse": null
+    },
+    "document-fr_light_00.jpg": {
+      "nom_entreprise": "SOCIÉTÉ MÉDITERRANÉENNE DE LOGISTIQUE ET SERVICES",
+      "matricule_fiscal": "1584392M",
+      "adresse": "18, rue des Oliviers. Zone Industrielle Charguia II, 2035 Ariana"
+    },
+    "document-fr_light_01.jpg": {
+      "nom_entreprise": "SOCIÉTÉ MÉDITERRANÉENNE DE LOGISTIQUE ET SERVICES",
+      "matricule_fiscal": "1584392M",
+      "adresse": "18, rue des Oliviers. Zone Industrielle Charguia II. 2035 Ariana"
+    },
+    "document-fr_light_02.jpg": {
+      "nom_entreprise": "SOCIÉTÉ MÉDITERRANÉENNE DE LOGISTIQUE ET SERVICES",
+      "matricule_fiscal": "1584392M",
+      "adresse": "18, rue des Oliviers, Zone Industrielle Charguia II, 2035 Ariana"
+    },
+    "document-fr_light_04.jpg": {
+      "nom_entreprise": "SOCIÉTÉ MÉDITERRANÉENNE DE LOGISTIQUE ET SERVICES",
+      "matricule_fiscal": "1584997M",
+      "adresse": "18. rue des Obviers Zone industrabe Charquis II 2035 Arias"
+    },
+    "document-fr_light_05.jpg": {
+      "nom_entreprise": "SERVICES",
+      "matricule_fiscal": "1584392M",
+      "adresse": "Ariana"
+    },
+    "document-fr_light_07.jpg": {
+      "nom_entreprise": "SOCIÉTÉ MÉDITERRANÉENNE DE LOGISTIQUE ET SERVICES",
+      "matricule_fiscal": "1564392M",
+      "adresse": "18, rue des Oliviers. Zone Industrielle Charguia I. 2035 Arana"
+    }
+  },
+  "norm": {
+    "document-ar.png": {
+      "nom_entreprise": "الشركة التونسية للصناعات والرزبوت",
+      "matricule_fiscal": "1629485A",
+      "adresse": "المنتطقة الصناعية طريق قابس كلم 4. 3052 صقاقس"
+    },
+    "document-fr.png": {
+      "nom_entreprise": "SOCIÉTÉ MÉDITERRANÉENNE DE LOGISTIQUE ET SERVICES",
+      "matricule_fiscal": "1584392M",
+      "adresse": "18, rue des Oliviers, Zone Industrielle Charguia II, 2035 Ariana"
+    },
+    "document-ar_light_00.jpg": {
+      "nom_entreprise": "الشركة التونسية للصناعات الغذائية والزبوت",
+      "matricule_fiscal": "1629485A",
+      "adresse": "المتطقة الصناعية طريق قابس كلم 4. 3052 صفاقس"
+    },
+    "document-ar_light_01.jpg": {
+      "nom_entreprise": "الشركة التونسية للصناعات والزبوت",
+      "matricule_fiscal": "1629485A",
+      "adresse": "المنطقة الصناعية طريق قابس كام 3052 صقائكس"
+    },
+    "document-ar_light_02.jpg": {
+      "nom_entreprise": "الشركة التوتسية للصناعات الغذالية والزبوت",
+      "matricule_fiscal": "1629485A",
+      "adresse": "المتطقة الصناعية طريق قابس كلم 4, 3052 صفاقفكس"
+    },
+    "document-ar_light_03.jpg": {
+      "nom_entreprise": "الشركة التونسية للصناعات العذائية والزبوت",
+      "matricule_fiscal": "5922019J",
+      "adresse": null
+    },
+    "document-ar_light_04.jpg": {
+      "nom_entreprise": "الشركة التونسية صناعات الغذالية والزيون",
+      "matricule_fiscal": null,
+      "adresse": null
+    },
+    "document-ar_light_05.jpg": {
+      "nom_entreprise": "الشركة التونسية لتصناعات الغذائبة والزبوت",
+      "matricule_fiscal": "1629485A",
+      "adresse": "المتطقة الصناعية طريق قابس كذم 4, 3052 صقاقكس"
+    },
+    "document-fr_light_00.jpg": {
+      "nom_entreprise": "SOCIÉTÉ MÉDITERRANÉENNE DE LOGISTIQUE ET SERVICES",
+      "matricule_fiscal": "1584392M",
+      "adresse": "18, rue des Oliviers. Zone Industrielle Charguia II, 2035 Ariana"
+    },
+    "document-fr_light_01.jpg": {
+      "nom_entreprise": "SOCIÉTÉ MÉDITERRANÉENNE DE LOGISTIQUE ET SERVICES",
+      "matricule_fiscal": "1584392M",
+      "adresse": "18, rue des Oliviers. Zone Industrielle Charguia II. 2035 Ariana"
+    },
+    "document-fr_light_02.jpg": {
+      "nom_entreprise": "SOCIÉTÉ MÉDITERRANÉENNE DE LOGISTIQUE ET SERVICES",
+      "matricule_fiscal": "1584392M",
+      "adresse": "18, rue des Oliviers, Zone Industrielle Charguia II, 2035 Ariana"
+    },
+    "document-fr_light_04.jpg": {
+      "nom_entreprise": "SOCIÉTÉ MÉDITERRANÉENNE DE LOGISTIQUE ET SERVICES",
+      "matricule_fiscal": "1684357M",
+      "adresse": null
+    },
+    "document-fr_light_05.jpg": {
+      "nom_entreprise": "SERVICES",
+      "matricule_fiscal": "1584392M",
+      "adresse": "Ariana"
+    },
+    "document-fr_light_07.jpg": {
+      "nom_entreprise": "SOCIÉTÉ MÉDITERRANÉENNE DE LOGISTIQUE ET SERVICES",
+      "matricule_fiscal": "1684392M",
+      "adresse": "18, rue des Oliviers. Zone Industrielle Charguia ll. 2035 Ariana"
+    }
+  },
+  "robust": {
+    "document-ar.png": {
+      "nom_entreprise": "الشركة التونسية للصناعات والرزبوت",
+      "matricule_fiscal": "1629485A",
+      "adresse": "المنتطقة الصناعية طريق قابس كلم 4. 3052 صقاقس"
+    },
+    "document-fr.png": {
+      "nom_entreprise": "SOCIÉTÉ MÉDITERRANÉENNE DE LOGISTIQUE ET SERVICES",
+      "matricule_fiscal": "1584392M",
+      "adresse": "18, rue des Oliviers, Zone Industrielle Charguia II, 2035 Ariana"
+    },
+    "document-ar_light_00.jpg": {
+      "nom_entreprise": "الشركة التونسية للصناعات الغذائية والزبوت",
+      "matricule_fiscal": "1629485A",
+      "adresse": "المتطقة الصناعية طريق قابس كلم 4. 3052 صفاقس"
+    },
+    "document-ar_light_01.jpg": {
+      "nom_entreprise": "الشركة التونسية للصناعات العدذاتية والزبوت",
+      "matricule_fiscal": "1629485A",
+      "adresse": "المنطقة الصناعية طريق قابس كام 4. 3052 صفاقكس"
+    },
+    "document-ar_light_02.jpg": {
+      "nom_entreprise": "الشركة التوتسية للصناعات الغذالية والزبوت",
+      "matricule_fiscal": "1629485A",
+      "adresse": "المتطقة الصناعية طريق قابس كلم 4, 3052 صفاقفكس"
+    },
+    "document-ar_light_03.jpg": {
+      "nom_entreprise": "الشركة التونسية للصناعات العذائية والزبوت",
+      "matricule_fiscal": "5922019J",
+      "adresse": null
+    },
+    "document-ar_light_04.jpg": {
+      "nom_entreprise": null,
+      "matricule_fiscal": "1629485A",
+      "adresse": null
+    },
+    "document-ar_light_05.jpg": {
+      "nom_entreprise": "الشركة التونسية لتصناعات الغذائبة والزبوت",
+      "matricule_fiscal": "1629485A",
+      "adresse": "المتطقة الصناعية طريق قابس كذم 4, 3052 صقاقكس"
+    },
+    "document-fr_light_00.jpg": {
+      "nom_entreprise": "SOCIÉTÉ MÉDITERRANÉENNE DE LOGISTIQUE ET SERVICES",
+      "matricule_fiscal": "1584392M",
+      "adresse": "18, rue des Oliviers. Zone Industrielle Charguia II, 2035 Ariana"
+    },
+    "document-fr_light_01.jpg": {
+      "nom_entreprise": "SOCIÉTÉ MÉDITERRANÉENNE DE LOGISTIQUE ET SERVICES",
+      "matricule_fiscal": "1584392M",
+      "adresse": "18, rue des Oliviers, Zone Industrielle Charguia II, 2035 Ariana"
+    },
+    "document-fr_light_02.jpg": {
+      "nom_entreprise": "SOCIÉTÉ MÉDITERRANÉENNE DE LOGISTIQUE ET SERVICES",
+      "matricule_fiscal": "1584392M",
+      "adresse": "18, rue des Oliviers, Zone Industrielle Charguia II, 2035 Ariana"
+    },
+    "document-fr_light_04.jpg": {
+      "nom_entreprise": "SOCIÉTÉ MÉDITERRANÉENNE DE LOGISTIQUE ET SERVICES",
+      "matricule_fiscal": "1684997M",
+      "adresse": "15, rue des Otvers Zone indurtrate Charguia 1 2036 Ariana"
+    },
+    "document-fr_light_05.jpg": {
+      "nom_entreprise": "SOCIÉTÉ MÉDITERRANÉENNE DE LOGISTIQUE ET SERVICES",
+      "matricule_fiscal": "1584392M",
+      "adresse": "18, rue des Oliviers. Zone Industrielle Charguia II, 2035 are"
+    },
+    "document-fr_light_07.jpg": {
+      "nom_entreprise": "SOCIÉTÉ MÉDITERRANÉENNE DE LOGISTIQUE ET SERVICES",
+      "matricule_fiscal": "1664392M",
+      "adresse": "18, rue des Oliviers Zone Industrielle Charguia II, 2035 Ariana"
+    }
+  },
+  "adaptatif": {
+    "document-ar.png": {
+      "nom_entreprise": "الشركة التونسية للصناعات والرزبوت",
+      "matricule_fiscal": "1629485A",
+      "adresse": "المنتطقة الصناعية طريق قابس كلم 4. 3052 صقاقس"
+    },
+    "document-fr.png": {
+      "nom_entreprise": "SOCIÉTÉ MÉDITERRANÉENNE DE LOGISTIQUE ET SERVICES",
+      "matricule_fiscal": "1584392M",
+      "adresse": "18, rue des Oliviers, Zone Industrielle Charguia II, 2035 Ariana"
+    },
+    "document-ar_light_00.jpg": {
+      "nom_entreprise": "الشركة التونسية للصناعات الغذائية والزبوت",
+      "matricule_fiscal": "1629485A",
+      "adresse": "المتطقة الصناعية طريق قابس كلم 4. 3052 صفاقس"
+    },
+    "document-ar_light_01.jpg": {
+      "nom_entreprise": "الشركة التونسية للصناعات والزبوت",
+      "matricule_fiscal": "1629485A",
+      "adresse": "المنطقة الصناعية طريق قابس كام 3052 صقائكس"
+    },
+    "document-ar_light_02.jpg": {
+      "nom_entreprise": "الشركة التوتسية للصناعات الغذالية والزبوت",
+      "matricule_fiscal": "1629485A",
+      "adresse": "المنتطقة الصناعية طريق قابس كلم 4, 3052 صفاقفكس"
+    },
+    "document-ar_light_03.jpg": {
+      "nom_entreprise": "الشركة التونسية للصناعات العذائية والزبوت",
+      "matricule_fiscal": "5922019J",
+      "adresse": null
+    },
+    "document-ar_light_04.jpg": {
+      "nom_entreprise": null,
+      "matricule_fiscal": "1629485A",
+      "adresse": null
+    },
+    "document-ar_light_05.jpg": {
+      "nom_entreprise": "الشركة التونسية لتصناعات الغذائبة والزبوت",
+      "matricule_fiscal": "1629485A",
+      "adresse": "المتطقة الصناعية طريق قابس كذم 4, 3052 صقاقكس"
+    },
+    "document-fr_light_00.jpg": {
+      "nom_entreprise": "SOCIÉTÉ MÉDITERRANÉENNE DE LOGISTIQUE ET SERVICES",
+      "matricule_fiscal": "1584392M",
+      "adresse": "18, rue des Oliviers. Zone Industrielle Charguia II, 2035 Ariana"
+    },
+    "document-fr_light_01.jpg": {
+      "nom_entreprise": "SOCIÉTÉ MÉDITERRANÉENNE DE LOGISTIQUE ET SERVICES",
+      "matricule_fiscal": "1584392M",
+      "adresse": "18, rue des Oliviers. Zone Industrielle Charguia II. 2035 Ariana"
+    },
+    "document-fr_light_02.jpg": {
+      "nom_entreprise": "SOCIÉTÉ MÉDITERRANÉENNE DE LOGISTIQUE ET SERVICES",
+      "matricule_fiscal": "1584392M",
+      "adresse": "18, rue des Oliviers, Zone Industrielle Charguia II, 2035 Ariana"
+    },
+    "document-fr_light_04.jpg": {
+      "nom_entreprise": "SOCIÉTÉ MÉDITERRANÉENNE DE LOGISTIQUE ET SERVICES",
+      "matricule_fiscal": "1684997M",
+      "adresse": "15, rue des Otvers Zone indurtrate Charguia 1 2036 Ariana"
+    },
+    "document-fr_light_05.jpg": {
+      "nom_entreprise": "SERVICES",
+      "matricule_fiscal": "1584392M",
+      "adresse": "Ariana"
+    },
+    "document-fr_light_07.jpg": {
+      "nom_entreprise": "SOCIÉTÉ MÉDITERRANÉENNE DE LOGISTIQUE ET SERVICES",
+      "matricule_fiscal": "1684392M",
+      "adresse": "18, rue des Oliviers. Zone Industrielle Charguia ll. 2035 Ariana"
+    }
+  }
+}
